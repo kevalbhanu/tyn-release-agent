@@ -1,0 +1,37 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Secrets (only the template is committed)
+.env
+.env.*
+!.env.example
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Testing and tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Input dataset stays local; importer state is regenerated
+data/input/*
+!data/input/.gitkeep
+
+# Temporary local helper scripts
+check_tyn_integrations.py

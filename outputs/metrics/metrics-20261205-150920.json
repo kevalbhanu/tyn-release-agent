@@ -1,0 +1,11 @@
+{
+  "elapsed_seconds": 318.1,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "model_calls": 25,
+  "model_call_failures": 0,
+  "input_tokens": 62692,
+  "output_tokens": 12132,
+  "total_tokens": 74824,
+  "tool_calls": 52,
+  "jira_http_calls": 69
+}

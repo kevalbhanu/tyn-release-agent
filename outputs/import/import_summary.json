@@ -1,0 +1,31 @@
+{
+  "dataset": {
+    "records": 400,
+    "kinds": {
+      "evidence": 202,
+      "work": 185,
+      "requirement": 12,
+      "manifest": 1
+    },
+    "links": 76,
+    "comments": 2059
+  },
+  "issues_created": 400,
+  "comments_added": 2059,
+  "statuses": {
+    "transitioned": 252,
+    "unavailable_statuses": []
+  },
+  "links": {
+    "links_in_dataset": 76,
+    "links_created": 76,
+    "swapped_arguments": false
+  },
+  "verification": {
+    "issues_in_jira": 400,
+    "comments_in_jira": 2059,
+    "missing_issues": []
+  },
+  "jira_calls": 2653,
+  "elapsed_seconds": 565.8
+}
